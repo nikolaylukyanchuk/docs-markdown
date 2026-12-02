@@ -9,17 +9,6 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "api-example",
-          "quickstart",
-          "components",
-          "api"
-        ]
-      }
-    ],
     "global": {
       "anchors": [
         {
@@ -33,7 +22,27 @@
           "icon": "newspaper"
         }
       ]
-    }
+    },
+    "tabs": [
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api-example",
+              "quickstart",
+              "components",
+              "api"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API reference",
+        "openapi": "openapi.json"
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
