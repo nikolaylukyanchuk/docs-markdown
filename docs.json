@@ -10,10 +10,10 @@
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
-      "api-example",
       {
         "group": "Getting Started",
         "pages": [
+          "api-example",
           "quickstart",
           "components",
           "api"
