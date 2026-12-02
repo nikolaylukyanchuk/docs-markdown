@@ -1,0 +1,37 @@
+---
+title: "API Example"
+---
+
+## Get User
+
+`GET /v1/users/{id}`
+
+<ParamField path="id" type="string" required>
+  The user ID.
+</ParamField>
+
+<RequestExample>
+
+```bash cURL
+curl https://example.com
+```
+
+</RequestExample>
+
+---
+
+## Create User
+
+`POST /v1/users`
+
+<ParamField body="email" type="string" required>
+  The user's email address.
+</ParamField>
+
+<RequestExample>
+
+```bash cURL
+curl -X POST https://example.com -d '{"email":"test@example.com"}'
+```
+
+</RequestExample>
