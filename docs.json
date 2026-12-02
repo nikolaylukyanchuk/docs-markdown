@@ -14,7 +14,8 @@
         "group": "Getting Started",
         "pages": [
           "quickstart",
-          "components"
+          "components",
+          "api"
         ]
       }
     ],
