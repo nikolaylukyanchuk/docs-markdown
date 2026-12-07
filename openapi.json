@@ -11,12 +11,22 @@
       "description": "Production server"
     }
   ],
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ],
   "paths": {
     "/users": {
       "get": {
         "summary": "List all users",
         "operationId": "listUsers",
         "tags": ["Users"],
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
         "parameters": [
           {
             "name": "limit",
@@ -87,6 +97,11 @@
         "summary": "Get a user by ID",
         "operationId": "getUserById",
         "tags": ["Users"],
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ],
         "parameters": [
           {
             "name": "userId",
