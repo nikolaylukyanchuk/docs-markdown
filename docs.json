@@ -33,7 +33,8 @@
               "api-example",
               "quickstart",
               "components",
-              "api"
+              "api",
+              "intro"
             ]
           }
         ]
